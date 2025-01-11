@@ -5,6 +5,7 @@ Here is the [link to current master software repository (2025)]().
 The main resources in this Wiki:
 
 * [[Building and installing the software]]
+* [[Updating firmware]]
 * [[Software design]]
 * [[Swerve drive]]
 * [[Peripherals]]
