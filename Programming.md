@@ -4,9 +4,9 @@ Here is the [link to current master software repository (2025)]().
 
 The main resources in this Wiki:
 
-* [[Design overview]]
-* * [[Swerve drive overview]]
-* * [[Peripherals overview]]
-* * [[Vision overview]]
-* * [[Autonomy overview]]
-* * [[Driver notes]]
+* [[Software design]]
+* [[Swerve drive]]
+* [[Peripherals]]
+* [[Vision]]
+* [[Autonomy]]
+* [[Driving notes]]
