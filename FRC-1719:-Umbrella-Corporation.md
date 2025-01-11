@@ -2,5 +2,5 @@ This is the persistent documentation page for FRC team 1719, Umbrella Corporatio
 
 The main categories are:
 
-* Programming
-* Hardware design
+* [[Programming]]
+* [[Hardware]]
