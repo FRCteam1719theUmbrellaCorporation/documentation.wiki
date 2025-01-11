@@ -10,12 +10,15 @@ Click the WPI menu and select "WPILib: Build Robot Code"
 
 <img width="1154" alt="image" src="https://github.com/user-attachments/assets/50f28ac2-29b0-470b-b656-223ac4c36cc3" />
 
-# Deploying the software to the robot
+* If everything built correctly, you should see this in the terminal:
 
-* Connect your computer's WiFi network to the RoboRIO's WiFi access point, e.g, `1719-Starr`. 
-* Use the WPI command "WPILib: Deploy Robot Code". You should see this in a terminal:
+You should see this in a terminal:
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/7b58eef6-5ec5-4e65-a3e4-c0ecd6840ec9" />
 
+# Deploying the software to the robot
+
+* Connect your computer's WiFi network to the RoboRIO's WiFi access point, e.g, `1719-Starr`. 
+* Use the WPI command "WPILib: Deploy Robot Code". 
 
 
