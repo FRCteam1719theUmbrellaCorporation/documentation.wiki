@@ -6,7 +6,9 @@ All software can be built and developed on a Mac, Linux PC or Windows PC. Howeve
 
 * Clone the main repository from [here](https://github.com/FRCteam1719theUmbrellaCorporation/2025)
 
-Click the WPI menu and select "WPILib: Build Robot Code"
+* Use "Open Folder" in VS Code, open the repository directory. 
+
+* Click the WPI menu and select "WPILib: Build Robot Code"
 
 <img width="1154" alt="image" src="https://github.com/user-attachments/assets/50f28ac2-29b0-470b-b656-223ac4c36cc3" />
 
