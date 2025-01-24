@@ -31,3 +31,8 @@ Perry Sahnow on Jan 16 2025 changed a line in tuner constants for CTRE Swerve: p
 
 Perry changed the type canbus from null to "Drivetrain"
 
+
+
+
+Neel Shrestha and Ian Borden changed the P in PID on 1/24/25 for Nemo inside swerve PID Properties to 0.005 from ~0.002
+
