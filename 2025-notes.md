@@ -47,7 +47,7 @@ January 25th 2025 - Ian Borden
 - Back Right kraken on Nemo Chassis does not need to invert drive or angle encoder as both Raw Absolute Encoder and Raw Angle Encoder in Shuffleboard increase
 
 -Back left Raw Absolute Encoder =54.66796875
--Back right Raw Absolute Encoder =291.62109373 or ~291.7
+-Back right Raw Absolute Encoder =291.62109375 or ~291.7
 -Front left Raw Absolute Encoder =129.814453125 or ~129.72655
 -Front right Raw Absolute Encoder =35.595703125
 
