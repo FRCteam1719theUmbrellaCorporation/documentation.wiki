@@ -60,6 +60,7 @@ Back Right = 354.463
 
 Front Left Drive needed to be inverted
 
+Angle PID in PID properties on Nemo was changed to 0.005 from 0.0020645
 
 
 
