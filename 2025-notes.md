@@ -36,3 +36,7 @@ Perry changed the type canbus from null to "Drivetrain"
 
 Neel Shrestha and Ian Borden changed the P in PID on 1/24/25 for Nemo inside swerve PID Properties to 0.005 from ~0.002
 
+
+<img width="612" alt="Screenshot 2025-01-25 at 10 03 34 AM" src="https://github.com/user-attachments/assets/ae5b34d4-3fee-471f-8611-0931739c5458" />
+
+
