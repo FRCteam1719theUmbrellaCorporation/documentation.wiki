@@ -32,11 +32,24 @@ Perry Sahnow on Jan 16 2025 changed a line in tuner constants for CTRE Swerve: p
 Perry changed the type canbus from null to "Drivetrain"
 
 
-
-
 Neel Shrestha and Ian Borden changed the P in PID on 1/24/25 for Nemo inside swerve PID Properties to 0.005 from ~0.002
 
 
 <img width="612" alt="Screenshot 2025-01-25 at 10 03 34 AM" src="https://github.com/user-attachments/assets/ae5b34d4-3fee-471f-8611-0931739c5458" />
+
+
+
+
+January 25th 2025 - Ian Borden
+- Front Left kraken on Nemo Chassis does not need to invert drive or angle encoder as both Raw Absolute Encoder and Raw Angle Encoder in Shuffleboard increase
+- Back Left kraken on Nemo Chassis does not need to invert drive or angle encoder as both Raw Absolute Encoder and Raw Angle Encoder in Shuffleboard increase
+- Front Right kraken on Nemo Chassis does not need to invert drive or angle encoder as both Raw Absolute Encoder and Raw Angle Encoder in Shuffleboard increase
+- Back Right kraken on Nemo Chassis does not need to invert drive or angle encoder as both Raw Absolute Encoder and Raw Angle Encoder in Shuffleboard increase
+
+Backleft Raw Absolute Encoder =54.66796875
+Backright Raw Absolute Encoder =291.62109373 or ~291.7
+Frontleft Raw Absolute Encoder =129.814453125 or ~129.72655
+Frontright Raw Absolute Encoder =35.595703125
+
 
 
