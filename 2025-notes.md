@@ -52,7 +52,7 @@ Not Accurate:
 -Front left Raw Absolute Encoder =129.814453125 or ~129.72655
 -Front right Raw Absolute Encoder =35.595703125
 
-Accurate:
+Accurate as of Saturday 25 afternoon:
 Front Left = 359.912 or 0
 Back Left = 0
 Front Right = 0.703 or 0.615
@@ -64,4 +64,8 @@ Angle PID in PID properties on Nemo was changed to 0.005 from 0.0020645
 
 Drive Gear Ratio in physical properties for nemo was changed to 8.14
 
-
+1/28/25 Encoder offsets
+front right 35.08
+back right 294.87
+back left 54.49
+front left 129.81
