@@ -4,7 +4,7 @@ Vision is handled by the Limelight cameras. The camera has its own CPU and can d
 * Pose (position on the field) estimation, based on April tags.
 * Object detection.
 
-# Pose
+# Pose (position on field)
 
 For autonomy it's useful to be able to know where the robot is at any given moment. This is called "pose" estimation. While you can get a guess for post from the [[Swerve Drive]] ([pose estimation](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/state-space/state-space-pose-estimators.html)), that calculation is based on [dead reckoning](https://en.wikipedia.org/wiki/Dead_reckoning), i.e., it starts from a known position and then updates its guess based on how the wheels have moved. Even if you set the initial position properly, this might not continue to be an accurate estimate as time goes on.
 
@@ -20,3 +20,19 @@ The Swerve Drive library (both `yagsl` and the CTRE version) do dead-reckoning p
 
 `m_poseEstimator.addVisionMeasurement(visionMeasurement2d, Timer.getFPGATimestamp());`
 
+### Field maps
+
+We've tested this and it seems to work. HOWEVER, there is an important caveat: the robot needs to have a map of the field, which tells it where the AprilTags are. There is a [tool for building this map](https://docs.limelightvision.io/docs/docs-limelight/pipeline-apriltag/apriltag-map-builder) It outputs a .fmap file which is a JSON file that gives the details of the location of each tag on the field.
+
+# Moving to the location of a tag
+
+Sometimes you want to implement a command that tells the robot to drive directly to the location of an AprilTag. We've tested this in the 2025 code and it works, but needs to be documented here. Rough idea:
+
+1. You can ask the LimeLight library to give the pose of a target tag (i.e., the tag that it sees in its vision.) You need to ask for this in robot coordinates. 
+2. These are measured with the robot at 0,0 (or 0,0,0 if you're in 3D.) See [this page](https://docs.limelightvision.io/docs/docs-limelight/pipeline-apriltag/apriltag-coordinate-systems) for a detailed explanation of the different coordinate systems and exactly what they mean.
+3. You can then tell PathPlanner to dynamically go to that location. This is in the code but the exact command needs to be documented.
+4. The robot will drive there. Often it will crash straight into the tag, so you have to be a little careful about your configurations and offsets.
+
+# Configuring the Limelight camera
+
+The camera has a bunch of internal settings that need to be configured. One of the most important of these is the location of the camera on the robot chassis. There is a configurator tool that sets this. We need to document how this works.
