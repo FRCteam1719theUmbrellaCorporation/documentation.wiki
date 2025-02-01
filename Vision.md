@@ -4,6 +4,8 @@ Vision is handled by the Limelight cameras. The camera has its own CPU and can d
 * Pose (position on the field) estimation, based on April tags.
 * Object detection.
 
+Note: see "Troubleshooting" below for some tips if stuff goes wrong. 
+
 # Pose (position on field)
 
 For autonomy it's useful to be able to know where the robot is at any given moment. This is called "pose" estimation. While you can get a guess for post from the [[Swerve Drive]] ([pose estimation](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/state-space/state-space-pose-estimators.html)), that calculation is based on [dead reckoning](https://en.wikipedia.org/wiki/Dead_reckoning), i.e., it starts from a known position and then updates its guess based on how the wheels have moved. Even if you set the initial position properly, this might not continue to be an accurate estimate as time goes on.
@@ -36,3 +38,11 @@ Sometimes you want to implement a command that tells the robot to drive directly
 # Configuring the Limelight camera
 
 The camera has a bunch of internal settings that need to be configured. One of the most important of these is the location of the camera on the robot chassis. There is a configurator tool that sets this. We need to document how this works.
+
+# Troubleshooting
+
+We ran into various issue along the way. Here are a few:
+
+* We bricked the Limelight cameras (two of them!) by upload a bad .fmap file. This seemed like it was Game over for the cameras. Turns out they were only messed up *if they could see an AprilTag.* Once we hid the AprilTags, they stopped being unresponsive.
+
+* The robot coordinates are almost always different from what the docs say. You'll get Target Coordinates when you ask for Robot Coordinates.
