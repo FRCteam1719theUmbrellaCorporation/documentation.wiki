@@ -69,3 +69,7 @@ front right 35.08
 back right 294.87
 back left 54.49
 front left 129.81
+
+
+2/4/25
+During Path Planning it is critical that the wheels are facing relative forward when starting the path or else the robot will not fully complete the path
