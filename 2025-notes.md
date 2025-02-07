@@ -77,3 +77,5 @@ During Path Planning it is critical that the wheels are facing relative forward 
 
 2/7/25
 When working on Nemo YAGSL intake subsystem go to constants to find the ID for the motors. As of this date HBG didn’t know what ID values to put in. Change later
+
+Additionally super important add armangle PIDs
