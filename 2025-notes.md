@@ -73,3 +73,7 @@ front left 129.81
 
 2/4/25
 During Path Planning it is critical that the wheels are facing relative forward when starting the path or else the robot will not fully complete the path
+
+
+2/7/25
+When working on Nemo YAGSL intake subsystem go to constants to find the ID for the motors. As of this date HBG didn’t know what ID values to put in. Change later
