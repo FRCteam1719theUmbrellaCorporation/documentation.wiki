@@ -79,3 +79,8 @@ During Path Planning it is critical that the wheels are facing relative forward 
 When working on Nemo YAGSL intake subsystem go to constants to find the ID for the motors. As of this date HBG didn’t know what ID values to put in. Change later
 
 Additionally super important add armangle PIDs
+
+
+3/5/25
+https://docs.yagsl.com/configuring-yagsl/the-eight-steps
+This website was used and at step 2, the robot worked and drove correctly but had the gyro only show 0 or 180 degrees
