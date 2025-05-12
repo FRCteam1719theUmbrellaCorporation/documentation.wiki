@@ -48,7 +48,7 @@ Section 2: OOP
 When you start learning a programming Language, it feels habitual to start off by creating a simple Hello World program. 
 
 Here is what a Hello World program looks like in Java
-```Java
+```java
 public class Main {
     public static void main(String[] args) {
         System.out.println("Hello, World!");
