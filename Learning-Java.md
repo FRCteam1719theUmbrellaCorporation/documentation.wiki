@@ -179,7 +179,7 @@ In javascript, arrays store data dynamically. _What does that mean..?_
 That means Javascript can store any form of data and be any size in it's arrays! Java is a statically typed language, so arrays work completly different
 
 ```java
-int myCoolArray[5] = {1, 2, 3, 4, 5};
+int myCoolArray[5] = {1, 2, 3, 4, 5}; // ewww C style arrays :/
 ```
 
 In java, arrays **must** be created with a fixed type and a fixed size. I won't go into specifics but this is an easy way of storing data. If you're curious about creating arrays of dynamic size, please checkout this section about data structures! 
