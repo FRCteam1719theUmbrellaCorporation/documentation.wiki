@@ -121,3 +121,65 @@ While you usually can't convert one type to another, there is another way
 ### Type casting
 
 > ⚠️ TODO!
+
+## Functions 
+
+Lets look at a JS function vs a Java function
+
+```js
+function addNumbers(x, y) {
+    return x + y;
+}
+```
+
+And here is our java implementation 
+
+```js
+int addNumbers(int x, int y) {
+    return x + y;
+}
+```
+
+In java, variables **and** return types are required in a function. this can be sort of a problem sometimes! 
+
+This often won't be a problem in java, but lets say we want to add 2 floats! oh no! While we can typecast our integers to floats, this function will always return an integer in it's current state. 
+> ℹ️ Java will automatically type your floats to ints in this senario if the next part is not an option! If you were to do this same in C or C++, you would have to typecast here! 
+
+Overloading functions allows us to add multiple functions with the same name, but with different parameters, and different return types.
+
+```java
+// put your ints here!
+int addNumbers(int x, int y) {
+    return x + y;
+}
+
+// floats ! ! !
+float addNumbers(float x, float y) {
+    return x + y;
+}
+``` 
+> ⚠️ You can **not** overload a function if they share the same variable parameters. Returns types can differ, however overloads will always need different variable params
+
+Functions are very important in any language, so it's key that you understand them
+
+## loops
+
+For and while loops are very similar to the JS (and C) implementation!
+
+The main difference here is explcitily typing stuff as ints / floats, and do while finally!
+Im not gonna talk about do while finally. dont use it, that's the moral of the story. i'll expand here at some point. we don't use them much though in robotics code
+
+
+## Arrays
+
+Arrays in java are **very** different than arrays in Java script
+
+In javascript, arrays store data dynamically. _What does that mean..?_
+
+That means Javascript can store any form of data and be any size in it's arrays! Java is a statically typed language, so arrays work completly different
+
+```java
+int myCoolArray[5] = {1, 2, 3, 4, 5};
+```
+
+In java, arrays **must** be created with a fixed type and a fixed size. I won't go into specifics but this is an easy way of storing data. If you're curious about creating arrays of dynamic size, please checkout this section about data structures! 
