@@ -4,7 +4,7 @@ All software can be built and developed on a Mac, Linux PC or Windows PC. Howeve
 
 * Download the [WPILib tool](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) here. This contains a customized version of VS Code with special WPI configuration commands built in. (You should *not* use the regular version of VS Code.)
 
-* Clone the main repository from [here](https://github.com/FRCteam1719theUmbrellaCorporation/2025)
+* Clone the main repository from [here](https://github.com/FRCteam1719theUmbrellaCorporation/NemoYagsl)
 
 * Use "Open Folder" in VS Code, open the repository directory. 
 
