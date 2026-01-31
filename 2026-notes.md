@@ -7,4 +7,6 @@ It should look something like this
 ![shuffleboard-tabs](https://github.com/user-attachments/assets/8c83a523-4f0f-4bb9-86b7-04f94c4bac3d)
 ---
 ***@Hbg1010 please add more detail to this section***
+
+Indicator light was saying there were issues with connectivity which was fixed with tape.
 Check SD cards and wire connectivity.
