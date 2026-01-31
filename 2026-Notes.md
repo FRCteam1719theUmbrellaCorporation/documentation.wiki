@@ -1,0 +1,1 @@
+# Notes for the year 2026
