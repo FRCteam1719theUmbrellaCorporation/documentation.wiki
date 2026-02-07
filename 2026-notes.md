@@ -18,3 +18,8 @@ Check SD cards and wire connectivity.
 
 Hello All Teams,
 We are FRC Team 1719: The Umbrella Corporation in Baltimore Maryland. For approximately the past week, we have been having issues with our MK4i kraken x60 swerve modules. After working properly during teleop a little while ago, all the sudden our modules changed to where running our angle/azimuth motors also run our drive motors. There were no code edits between everything working and not working. This makes it so that the wheel itself rotates while the entire module spins. During a test on CTRE's Phoenix Tuner X, a spot that is irrespective of code, this still happened. Our drive motor IDs are 11,21,31, and 36, our angle IDS are 12,22,32, and 37, our Cancoder IDs are 10,20,30, and 35, our Pidgeon 2 gyro is ID 2, and our PDH is ID 1. We have tried switching ID 11 and 12, but that still led to the same issue. Our team has gone through the entire Can chain multiple times and tried switching which motor gets power through the PDH. We seem to have done all the eliminating troubleshooting checks, even looking at REV hardware. After all of these attempts, our modules are still not working. It would be beyond appreciated if any team or team member knew of some way to solve this issue. Thank you!
+
+
+In YAGSL gen come, the PID for turning are automatically set to 0 and so the wheels will not rotate.
+
+Pathplanner generates an example path. Path planner automatically saves edits to paths in deploy.pathplanner.paths. PATH PLANNER WILL NOT SAVE A PATH UNLESS THE PHYSICAL PATH HAS CHANGED NOT JUST RENAMING THE EXAMPLE PATH. YOU MUST ACTUALLY CHANGE THE PATH IN SOME WAY FOR IT TO SAVE ON VSCODE.
