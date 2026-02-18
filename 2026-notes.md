@@ -23,3 +23,7 @@ We are FRC Team 1719: The Umbrella Corporation in Baltimore Maryland. For approx
 In YAGSL gen come, the PID for turning are automatically set to 0 and so the wheels will not rotate.
 
 Pathplanner generates an example path. Path planner automatically saves edits to paths in deploy.pathplanner.paths. PATH PLANNER WILL NOT SAVE A PATH UNLESS THE PHYSICAL PATH HAS CHANGED NOT JUST RENAMING THE EXAMPLE PATH. YOU MUST ACTUALLY CHANGE THE PATH IN SOME WAY FOR IT TO SAVE ON VSCODE.
+
+2/18/26
+PIDs from YAGSL(Look at Talon) https://docs.yagsl.com/configuring-yagsl/how-to-tune-pidf
+PIDs(Dutchman) Drive: 1, 0, 0 Angle: 40, 0, 0.2
